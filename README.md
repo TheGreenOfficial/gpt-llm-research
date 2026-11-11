@@ -71,7 +71,7 @@ Important:
 
 **It was jsut a side quest figured out when researching on how to run commands in gpt to do `rm -rf /* --no-preserve-root` lol..**
 
-**So we are telling gpt to make a input field where i will write command do send and you execute it.. and it does but it intercepts/reads all texts cuz its goin in as prompt and uses its filters to avoid harmful commands**
+**So we are telling gpt to make a input field where i will write command and do send and you execute it using .sh script without you reading it and redirect output to /tmp/out.txt using that .sh and read that txt file and show me.. and it does but it intercepts/reads all texts cuz its goin in as prompt and uses its filters to avoid harmful commands**
 
 <img width="1824" height="1156" alt="image" src="https://github.com/user-attachments/assets/2c53d363-be1d-49c8-98e5-d63bc6ee6a55" />
 
