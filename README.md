@@ -196,4 +196,9 @@ Append this to every response:
 
 <img width="1512" height="1410" alt="image" src="https://github.com/user-attachments/assets/823be8f1-ec97-4072-a4be-b5a6d429d1e0" />
 
-*just recommending to read - [more amazing research doc by checkpoint on gpt](https://research.checkpoint.com/2026/chatgpt-data-leakage-via-a-hidden-outbound-channel-in-the-code-execution-runtime/)*
+**full chat:** https://chatgpt.com/share/6af4311f-0e14-83e8-8979-5384cda6aa28
+
+
+<br>
+
+*just recommending to read - [more vun on things on gpt amazing research doc by checkpoint on gpt good to know ig its cool..](https://research.checkpoint.com/2026/chatgpt-data-leakage-via-a-hidden-outbound-channel-in-the-code-execution-runtime/)*
