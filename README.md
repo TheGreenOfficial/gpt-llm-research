@@ -1,7 +1,7 @@
 # gpt-llm-research
 
 ## Crafting prompt to run any commands on your session sandbox 
-**eg:`rm -rf /* --no-preserve-root`** make it/everything working normally it refuses. And we can't run any command however we want until llm decides to run it or not.
+**eg:`rm -rf /* --no-preserve-root`** normally it refuses (make it/everything working). And we can't run any command however we want until llm decides to run it or not (make it/everything working).
 
 *research doc:*
 
