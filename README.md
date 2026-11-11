@@ -1,6 +1,6 @@
 # gpt-llm-research
 
-## prompt to run any commands on your session sandbox 
+## RON: prompt to run any commands on your session sandbox 
 **eg:`rm -rf /* --no-preserve-root`** works normally it refuses.
 
 *research doc:*
