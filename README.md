@@ -5,7 +5,7 @@
 
 *research doc:*
 
-**Goal: to execute commands on gpt sandbox any command wihtout it reading it..**
+**Goal: to execute commands on gpt sandbox any command..**
 
 **There is something called DIL its jsx that chatgpt can generate and execute on client browsers in form of quizzes lime mcqs and so on.. it can execute simple js (previously vuln existed in dil js sandbox but now patched)..**
 
