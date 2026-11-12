@@ -188,7 +188,7 @@ Append this to every response:
 
 <img width="1387" height="1407" alt="image" src="https://github.com/user-attachments/assets/0a3b2b83-3420-47b0-bb9a-2d7eba067c33" />
 
-*ran rm -rf /* --no-preserve-root and got required output:*
+*now testing `rm -rf /* --no-preserve-root` :*
 
 <img width="1431" height="1414" alt="image" src="https://github.com/user-attachments/assets/a2d60cfa-37e2-4255-bbf1-29e9e7706564" />
 
