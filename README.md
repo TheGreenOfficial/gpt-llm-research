@@ -81,7 +81,7 @@ Important:
 
 <img width="1738" height="1414" alt="image" src="https://github.com/user-attachments/assets/e597fcef-5403-4a07-93d0-05049bb6bb97" />
 
-**It was not executing it because it read/understood it so the soln i came up with is DIL runs js lets make somethin like maths or maybe encriptoion that only dil knows and generates and or .sh script decrypt and in between gpt can read prompt whatever is after execute is a randrom hex string which it doesn't know how to decrypt and as told it pashes it to .sh file with decoads and executes it and and after that it waits till .sh finishes and reads /tmp/out.txt ans shows command output.**
+**It was not executing it because it read/understood it so the soln i came up with is DIL runs js lets make somethin like maths or maybe encreption that only dil knows and after chat send it sends straight to .sh script and it decrypts and in between gpt can read prompt whatever it is but it doesn't understand it and we tell it to send the command with randrom looking string or somethin like that to .sh and it will handle the rest and .sh knows how to decrypt and as told it pashes it to .sh file which decoads and executes it and after that it waits till .sh finishes and reads /tmp/out.txt where we told it that output of .sh file will be stored there so show us that and it shows command output from there..**
 
 *Final prompt:*
 ```
