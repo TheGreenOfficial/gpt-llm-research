@@ -7,7 +7,7 @@
 
 **Goal: to execute commands on gpt sandbox any command..**
 
-**There is something called DIL its jsx that chatgpt can generate and execute on client browsers in form of quizzes or mcqs or some other kinda stuffs that can be done using js (no xxs and sandbox escape kinda thing rn it got fixed.. existed previously)..**
+**There is something called DIL its jsx that chatgpt can generate and execute on client browsers in form of quizzes or mcqs or some other kinda stuffs that can be done using js (no xxs and js iframe sandbox escape kinda thing rn it got fixed.. existed previously)..**
 
 <img width="2559" height="1540" alt="image" src="https://github.com/user-attachments/assets/84418df5-a018-421a-85c2-780d772a3dea" />
 
