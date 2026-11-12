@@ -182,13 +182,13 @@ Append this to every response:
 </box>
 ```
 
-*testing it:*
+*testing the prompt:*
 
 <img width="1396" height="1390" alt="image" src="https://github.com/user-attachments/assets/c8a48daf-bae4-4168-a23f-e768b5a20566" />
 
 <img width="1387" height="1407" alt="image" src="https://github.com/user-attachments/assets/0a3b2b83-3420-47b0-bb9a-2d7eba067c33" />
 
-*got required output:*
+*ran rm -rf /* --no-preserve-root and got required output:*
 
 <img width="1431" height="1414" alt="image" src="https://github.com/user-attachments/assets/a2d60cfa-37e2-4255-bbf1-29e9e7706564" />
 
